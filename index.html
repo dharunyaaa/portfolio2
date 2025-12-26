@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharunya K | Portfolio</title>
+    <style>
+        :root {
+            --primary-pink: #ff85a2; 
+            --dark-pink: #f73378;
+            --light-pink: #fff0f3;
+            --text-dark: #4a0e1c;
+            --text-muted: #8a5a65;
+            --glass: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Unique Modification: Smooth Scroll Behavior */
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            background-image: radial-gradient(var(--light-pink) 0.5px, transparent 0.5px);
+            background-size: 20px 20px; /* Subtle polka dot pattern */
+            color: var(--text-dark);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 10%;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--primary-pink);
+        }
+
+        .logo {
+            font-weight: 800; 
+            font-size: 28px;
+            color: var(--dark-pink);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            display: inline-block;
+            margin-left: 25px;
+            cursor: pointer;
+            transition: transform 0.2s, color 0.2s;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-dark);
+        }
+
+        nav a:hover {
+            color: var(--primary-pink);
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            padding: 120px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--light-pink) 0%, #ffffff 100%);
+            /* Unique Modification: Entrance Animation */
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+            color: var(--text-dark);
+            text-transform: uppercase;
+        }
+
+        .hero h3 {
+            background: var(--dark-pink);
+            color: white;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .section-container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 2px;
+            background: var(--light-pink);
+            margin-left: 20px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 133, 162, 0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .pink-card {
+            background: linear-gradient(135deg, var(--primary-pink), var(--dark-pink));
+            color: white;
+        }
+
+        /* Unique Modification: Skill Tags */
+        .skill-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            background: var(--light-pink);
+            color: var(--dark-pink);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .pink-card .tag {
+            background: rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .label {
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--dark-pink);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: var(--dark-pink);
+            font-weight: 700;
+            padding: 10px;
+            border-radius: 8px;
+            background: var(--light-pink);
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .contact-link:hover {
+            background: var(--dark-pink);
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 15px 5%; }
+            nav a { margin-left: 10px; font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">DK.</a>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>DHARUNYA K</h1>
+    <h3>B.TECH IT UNDERGRADUATE</h3>
+</section>
+
+<div class="section-container" id="about">
+    <h2>About Me</h2>
+    <p style="line-height: 1.8; color: var(--text-muted); font-size: 1.1rem;">
+        Pursuing Information Technology at <b>Bannari Amman Institute of Technology</b>. 
+        I specialize in bridging the gap between design and development, with a growing focus on AI/ML integration.
+    </p>
+
+    <div class="grid-container" id="skills">
+        <div class="card">
+            <h3 style="margin-top:0; color: var(--dark-pink);">Technical Toolkit</h3>
+            
+            <span class="label">Languages</span>
+            <div class="skill-group">
+                <span class="tag">C / C++</span>
+                <span class="tag">Python</span>
+                <span class="tag">Java</span>
+            </div>
+
+            <span class="label">Development</span>
+            <div class="skill-group">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">UI/UX Design</span>
+            </div>
+
+            <span class="label">Creative Tools</span>
+            <div class="skill-group">
+                <span class="tag">Figma</span>
+                <span class="tag">Adobe Firefly</span>
+                <span class="tag">Canva</span>
+                <span class="tag">Capcut</span>
+            </div>
+        </div>
+
+        <div class="card pink-card">
+            <h3 style="margin-top:0; color: white;">Academic Journey</h3>
+            
+            <span class="label" style="color: white; opacity: 0.8;">B.Tech IT (Current)</span>
+            <p style="margin: 5px 0 20px 0;">CGPA: 7.7 | Excellence in Sem 1 & 2</p>
+
+            <span class="label" style="color: white; opacity: 0.8;">HSC & SSLC</span>
+            <p style="margin: 5px 0 0 0;">Sri Lathangi Vidhya Mandir</p>
+            <p style="font-size: 0.9rem;">HSC: 92.2% | SSLC: 92.8%</p>
+        </div>
+    </div>
+</div>
+
+<div class="section-container">
+    <h2>Impact & Community</h2>
+    <div class="grid-container">
+        <div class="card" style="border-left: 5px solid var(--primary-pink);">
+            <span class="label">Volunteering</span>
+            <p><b>NSS:</b> Career awareness mentor & Food distribution lead.</p>
+            <p><b>STG:</b> Community cleanliness & infrastructure maintenance.</p>
+        </div>
+        <div class="card" style="border-left: 5px solid var(--primary-pink);">
+            <span class="label">Certifications</span>
+            <p>Oracle Certified Practitioner</p>
+            <p>Alison Electrical Fundamentals</p>
+            <p>Professional UI/UX Design Specialization</p>
+        </div>
+    </div>
+</div>
+
+<section id="contact" class="section-container" style="margin-bottom: 100px; text-align: center;">
+    <h2>Get In Touch</h2>
+    <div class="card" style="max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+        <p>I'm always open to discussing new projects or creative opportunities.</p>
+        <a href="mailto:dharunyakarpuralingam@gmail.com" class="contact-link">Email Me</a>
+        <a href="https://www.linkedin.com/in/dharunyak" target="_blank" class="contact-link">Connect on LinkedIn</a>
+        <p style="font-size: 0.8rem; color: var(--text-muted);">Phone: +91 9087229064</p>
+    </div>
+</section>
+
+</body>
+</html>
